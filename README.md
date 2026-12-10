@@ -1,57 +1,50 @@
 <div align="center">
 
-<h1>Dechawiwatwong Detchang</h1>
+# Dechawiwatwong Detchang
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1200&color=FACC15&center=true&vCenter=true&width=600&lines=Application+Developer+%40+TCC+Technology;React+%C2%B7+Next.js+%C2%B7+Vue+%C2%B7+TypeScript+%C2%B7+Tailwind;From+Figma+to+production" alt="Typing SVG" />
+Full-Stack Developer · Bangkok, Thailand
 
-<p>
-  <a href="https://www.linkedin.com/in/dechawiwatwong-detchang-18526631a/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=FACC15" /></a>
-  <img alt="Bangkok, TH" src="https://img.shields.io/badge/Bangkok,_TH-0d1117?style=for-the-badge&logo=googlemaps&logoColor=FACC15" />
-</p>
+I build web products from Figma to production: React, Next.js and Vue on the front, Go and NestJS on the back.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dechawiwatwong-detchang-18526631a/) [![Kids' Science in 3D](https://img.shields.io/badge/Live_project-Kids'_Science_in_3D-111827?style=flat&logo=vercel&logoColor=white)](https://kids-science-3d.vercel.app)
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,vite,tailwind,threejs,nodejs,nestjs,go,mysql,mongodb,docker,githubactions,vercel,git,figma,flutter&perline=9" alt="TypeScript, React, Next.js, Vue, Vite, Tailwind CSS, Three.js, Node.js, NestJS, Go, MySQL, MongoDB, Docker, GitHub Actions, Vercel, Git, Figma, Flutter" />
 
 </div>
 
+<br>
 
 ### Experience
 
-| | Role | Where | When |
-|---|---|---|---|
-| 🟡 | **Application Developer** — sustainability platform, 7 microservice frontends | TCC Technology | `2025 — now` |
-| ⚪ | **Full-Stack Developer Intern** — Dealer Web platform with Next.js | SSL Logistics | `2024 — 2025` |
-| ⚪ | **UX/UI Designer** — Uni Clothes & Long Chud teams | Startup Thailand League | `2022 — 2023` |
+**Application Developer** · TCC Technology · Aug 2025 – Present
+- Build and maintain 7 frontend services for a sustainability platform on a microservice architecture, with React, TypeScript, Zustand, Zod and shadcn/ui, documented in Storybook
+- Render CMS-driven React content (HTML, images, interactive hotspots) inside a Flutter WebView for event experiences, and maintain a Next.js CMS
+- Work in Agile sprints: demo features at sprint reviews and write frontend unit tests
 
-### Featured Projects
+**Full-Stack Developer Intern** · SSL Logistics · 2024 – 2025
+- Built a dealer web platform with Next.js
 
-<p>
-  <a href="https://github.com/dayth36386/Restaurant-Space">
-    <img width="49%" alt="Restaurant Space" src="https://github-readme-stats.vercel.app/api/pin/?username=dayth36386&repo=Restaurant-Space&hide_border=true&bg_color=0d1117&title_color=FACC15&icon_color=FACC15&text_color=c9d1d9" />
-  </a>
-  <a href="https://github.com/dayth36386/excel-editor">
-    <img width="49%" alt="Excel Editor" src="https://github-readme-stats.vercel.app/api/pin/?username=dayth36386&repo=excel-editor&hide_border=true&bg_color=0d1117&title_color=FACC15&icon_color=FACC15&text_color=c9d1d9" />
-  </a>
-</p>
+**UX/UI Designer** · Startup Thailand League · 2022 – 2023
+- Designed products for the Uni Clothes and Long Chud teams
 
-**🍜 Restaurant Space** — full-stack restaurant platform · Next.js + **Go (Clean Architecture)** + MySQL + S3/MinIO, realtime via WebSocket, Google OAuth, one-command `docker compose up`
+### Featured projects
 
-**📊 [Excel Editor](https://excel-editor-two.vercel.app/)** — edit `.xlsx` in the browser as a data table or an Excel-style grid, then save it back with formatting intact · Vue 3 + TypeScript + shadcn-vue + ExcelJS, TH/EN, CI/CD to Vercel with semantic-release
-
-### Stack
-
-<p>
-  <img alt="TypeScript, React, Next.js, Vue, Vite, Tailwind CSS, Go, MySQL, Docker, Node.js, Figma, Git, GitHub Actions, Vercel, Flutter" src="https://skillicons.dev/icons?i=ts,react,nextjs,vue,vite,tailwind,go,mysql,docker,nodejs,figma,git,githubactions,vercel,flutter&theme=dark" />
-</p>
-
-### Stats
-
-<p>
-  <img height="160" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=dayth36386&show_icons=true&cache_seconds=21600&hide_border=true&bg_color=0d1117&title_color=FACC15&icon_color=FACC15&text_color=c9d1d9" />
-  <img height="160" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dayth36386&layout=compact&cache_seconds=21600&langs_count=8&hide=php,hack,ejs&hide_border=true&bg_color=0d1117&title_color=FACC15&text_color=c9d1d9" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dayth36386/dayth36386/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dayth36386/dayth36386/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/dayth36386/dayth36386/output/pacman-contribution-graph.svg" width="100%">
-</picture>
-
-<sub>🎓 B.Sc. Digital Technology Innovation · Kasem Bundit University · GPA 3.73</sub>
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4><a href="https://kids-science-3d.vercel.app">Kids' Science in 3D</a></h4>
+      <p>18 scroll-along 3D science lessons for Thai primary schools, in Thai and English.</p>
+      <p>Next.js · React Three Fiber · GitHub Actions</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://github.com/dayth36386/Restaurant-Space">Restaurant Space</a></h4>
+      <p>Full-stack restaurant platform with realtime updates, Google sign-in and a one-command Docker setup.</p>
+      <p>Next.js · Go · MySQL · S3</p>
+    </td>
+    <td width="33%" valign="top">
+      <h4><a href="https://excel-editor-two.vercel.app">Excel Editor</a></h4>
+      <p>Edit <code>.xlsx</code> files in the browser and save them back with formatting intact.</p>
+      <p>Vue 3 · TypeScript · ExcelJS</p>
+    </td>
+  </tr>
+</table>
